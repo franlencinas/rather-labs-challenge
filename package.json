@@ -1,0 +1,18 @@
+{
+  "name": "collateral-health",
+  "version": "1.0.0",
+  "description": "Pure domain library for collateral arrangement margin status calculation.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^4.1.10"
+  }
+}
